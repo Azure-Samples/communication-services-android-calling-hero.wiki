@@ -17,7 +17,7 @@ Below is a list of known issues related to this sample. These issues are activel
 - Calling library crash for invalid ACS token
   - Root cause [Issue 411](https://github.com/Azure/Communication/issues/411)
 
-**Issues closed by Calling SDK team, not tested by UI library team to confirm bug fix.**
+**Issues closed by Calling SDK team, not tested by team to confirm bug fix.**
 - [Android Teams Interop]Failed to get the participant list after state changed to connected in the addOnStateChangedListener 
   - Root cause [Issue 217](https://github.com/Azure/Communication/issues/217)
 - [Android Teams Interop] remoteParticipants/onRecordingActive listener not always get triggered after callState changing to connected
